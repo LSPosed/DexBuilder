@@ -14,10 +14,14 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/dex_format.h"
 #include "slicer/common.h"
 
 #include <zlib.h>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -105,3 +109,5 @@ char DescriptorToShorty(const char* descriptor) {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

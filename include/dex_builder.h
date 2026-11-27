@@ -33,6 +33,8 @@
 #ifndef DEX_BUILDER_H_
 #define DEX_BUILDER_H_
 
+#include "dex_builder_macros.h"
+
 #include <array>
 #include <forward_list>
 #include <functional>
@@ -46,6 +48,8 @@
 #include "slicer/dex_format.h"
 #include "slicer/dex_ir.h"
 #include "slicer/writer.h"
+
+DEX_BUILDER_BEGIN
 
 namespace startop {
 namespace dex {
@@ -1049,5 +1053,7 @@ template <> struct hash<startop::dex::TypeDescriptor> {
   }
 };
 } // namespace std
+
+DEX_BUILDER_END
 
 #endif // DEX_BUILDER_H_

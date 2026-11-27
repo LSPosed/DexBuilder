@@ -1,10 +1,14 @@
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include <string_view>
 #include <parallel_hashmap/phmap.h>
 #include <vector>
 
 #include "slicer/reader.h"
+
+DEX_BUILDER_BEGIN
 
 class DexHelper {
 public:
@@ -148,3 +152,5 @@ private:
     // for method search
     mutable std::vector<std::vector<bool>> searched_methods_;
 };
+
+DEX_BUILDER_END

@@ -16,9 +16,13 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 
 #include <stdlib.h>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -52,3 +56,5 @@ class ArrayView {
 };
 
 } // namespace slicer
+
+DEX_BUILDER_END

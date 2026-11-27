@@ -31,6 +31,8 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "dex_builder.h"
 #include "slicer/dex_bytecode.h"
 #include "slicer/dex_format.h"
@@ -38,6 +40,8 @@
 
 #include <array>
 #include <memory>
+
+DEX_BUILDER_BEGIN
 
 namespace startop {
 namespace dex {
@@ -968,3 +972,5 @@ ir::Proto *DexBuilder::GetOrEncodeProto(Prototype prototype) {
 
 } // namespace dex
 } // 
+
+DEX_BUILDER_END

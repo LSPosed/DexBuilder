@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/dex_ir.h"
 #include "slicer/chronometer.h"
 #include "slicer/dex_utf8.h"
@@ -26,6 +28,8 @@
 #include <vector>
 #include <functional>
 #include <cstdlib>
+
+DEX_BUILDER_BEGIN
 
 namespace ir {
 
@@ -340,3 +344,5 @@ void DexFile::Normalize() {
 }
 
 } // namespace ir
+
+DEX_BUILDER_END

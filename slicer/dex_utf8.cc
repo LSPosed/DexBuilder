@@ -14,7 +14,11 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/dex_format.h"
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -68,3 +72,5 @@ int Utf8Cmp(const char* s1, const char* s2) {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

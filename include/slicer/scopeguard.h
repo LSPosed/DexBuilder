@@ -16,6 +16,10 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
+DEX_BUILDER_BEGIN
+
 namespace slicer {
 
 // A simple and lightweight scope guard and macro
@@ -73,3 +77,5 @@ public:
     auto SLICER_SG_ANONYMOUS(_scope_guard_) = slicer::ScopeGuardHelper() << [&]()
 
 } // namespace slicer
+
+DEX_BUILDER_END

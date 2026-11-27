@@ -16,10 +16,14 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 
 #include <assert.h>
 #include <stdlib.h>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -48,3 +52,5 @@ class MemView {
 
 } // namespace slicer
 
+
+DEX_BUILDER_END

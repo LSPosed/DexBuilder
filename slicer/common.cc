@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/common.h"
 
 #include <stdio.h>
@@ -21,6 +23,8 @@
 #include <cstdarg>
 #include <set>
 #include <utility>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -55,3 +59,5 @@ void _fatal(const char* format, ...) {
 }
 
 } // namespace slicer
+
+DEX_BUILDER_END

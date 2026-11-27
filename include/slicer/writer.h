@@ -16,6 +16,8 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 #include "buffer.h"
 #include "arrayview.h"
@@ -25,6 +27,8 @@
 #include <map>
 #include <memory>
 #include <vector>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -243,3 +247,5 @@ class Writer {
 };
 
 }  // namespace dex
+
+DEX_BUILDER_END

@@ -16,6 +16,8 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 #include "memview.h"
 #include "arrayview.h"
@@ -47,6 +49,8 @@
 #define SLICER_IR_INDEXED_TYPE           \
   using IndexedNode::IndexedNode; \
   friend struct DexFile;
+
+DEX_BUILDER_BEGIN
 
 namespace ir {
 
@@ -473,3 +477,5 @@ private:
 
 #undef SLICER_IR_TYPE
 #undef SLICER_IR_INDEXED_TYPE
+
+DEX_BUILDER_END

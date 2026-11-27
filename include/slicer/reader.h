@@ -16,6 +16,8 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 #include "dex_format.h"
 #include "dex_ir.h"
@@ -24,6 +26,8 @@
 #include <stdlib.h>
 #include <map>
 #include <memory>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -180,3 +184,5 @@ class Reader {
 };
 
 }  // namespace dex
+
+DEX_BUILDER_END

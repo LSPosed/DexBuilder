@@ -1,3 +1,5 @@
+#include "dex_builder_macros.h"
+
 #include "dex_helper.h"
 
 #include <algorithm>
@@ -6,6 +8,8 @@
 #include "slicer/dex_leb128.h"
 #include "slicer/reader.h"
 #include "slicer/dex_utf8.h"
+
+DEX_BUILDER_BEGIN
 
 namespace {
 constexpr auto utf8_less = [](const std::string_view a, const std::string_view b) { return dex::Utf8Cmp(a.data(), b.data()) < 0; };
@@ -878,3 +882,5 @@ std::vector<size_t> DexHelper::GetPriority(const std::vector<size_t> &priority) 
     }
     return out;
 }
+
+DEX_BUILDER_END

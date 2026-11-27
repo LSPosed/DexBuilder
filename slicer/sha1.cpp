@@ -19,6 +19,8 @@ A million repetitions of "a"
 
 #define SHA1HANDSOFF
 
+#include "dex_builder_macros.h"
+
 #include <cstring>
 #include <sys/types.h>	/* for u_int*_t */
 #if defined(__sun)
@@ -97,6 +99,8 @@ A million repetitions of "a"
 #define R3(v,w,x,y,z,i) z+=(((w|x)&y)|(w&x))+blk(i)+0x8F1BBCDC+rol(v,5);w=rol(w,30);
 #define R4(v,w,x,y,z,i) z+=(w^x^y)+blk(i)+0xCA62C1D6+rol(v,5);w=rol(w,30);
 
+
+DEX_BUILDER_BEGIN
 
 /* Hash a single 512-bit block. This is the core of the algorithm. */
 
@@ -244,3 +248,5 @@ void SHA1Final(unsigned char digest[20], SHA1_CTX* context)
     memset(&finalcount, '\0', sizeof(finalcount));
 }
 /* ================ end of sha1.c ================ */
+
+DEX_BUILDER_END

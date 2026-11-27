@@ -16,7 +16,11 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include <chrono>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -51,3 +55,5 @@ class Chronometer {
 };
 
 } // namespace slicer
+
+DEX_BUILDER_END

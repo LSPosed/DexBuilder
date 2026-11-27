@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/writer.h"
 #include "slicer/common.h"
 #include "slicer/scopeguard.h"
@@ -29,6 +31,8 @@
 #include <cstdlib>
 #include <string.h>
 #include <algorithm>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -1157,3 +1161,5 @@ dex::u4 Writer::FilePointer(const ir::Node* ir_node) const {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

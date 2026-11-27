@@ -14,6 +14,8 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/reader.h"
 #include "slicer/dex_bytecode.h"
 #include "slicer/chronometer.h"
@@ -23,6 +25,8 @@
 #include <string.h>
 #include <type_traits>
 #include <cstdlib>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -1001,3 +1005,5 @@ void Reader::ValidateHeader() {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

@@ -16,6 +16,8 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 #include "arrayview.h"
 #include "memview.h"
@@ -26,6 +28,8 @@
 #include <algorithm>
 #include <vector>
 #include <cstring>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -177,3 +181,5 @@ class Buffer {
 
 } // namespace slicer
 
+
+DEX_BUILDER_END

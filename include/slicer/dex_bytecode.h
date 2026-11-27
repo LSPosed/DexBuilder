@@ -16,12 +16,16 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "dex_format.h"
 
 #include <stddef.h>
 
 // .dex bytecode definitions and helpers:
 // https://source.android.com/devices/tech/dalvik/dalvik-bytecode.html
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -214,3 +218,5 @@ size_t GetWidthFromBytecode(const u2* bytecode);
 Instruction DecodeInstruction(const u2* bytecode);
 
 }  // namespace dex
+
+DEX_BUILDER_END

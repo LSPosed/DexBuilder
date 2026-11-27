@@ -16,10 +16,14 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "dex_format.h"
 
 // LEB128 encode/decode helpers:
 // https://source.android.com/devices/tech/dalvik/dex-format.html
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -123,3 +127,5 @@ inline u1* WriteSLeb128(u1* ptr, s4 value) {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

@@ -16,6 +16,10 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
+DEX_BUILDER_BEGIN
+
 namespace slicer {
 
 // Encapsulate the runtime check and error reporting policy.
@@ -62,3 +66,5 @@ void _fatal(const char* format, ...) __attribute__((noreturn));
 
 } // namespace slicer
 
+
+DEX_BUILDER_END

@@ -16,9 +16,13 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include <vector>
 #include <cstdint>
 #include <memory>
+
+DEX_BUILDER_BEGIN
 
 namespace slicer {
 
@@ -241,3 +245,5 @@ void HashTable<Key, T, Hash>::PrintStats(const char* name, bool verbose) {
 }
 
 }  // namespace slicer
+
+DEX_BUILDER_END

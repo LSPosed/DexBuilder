@@ -16,10 +16,14 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "common.h"
 #include "dex_format.h"
 
 #include <vector>
+
+DEX_BUILDER_BEGIN
 
 namespace ir {
 
@@ -49,3 +53,5 @@ class IndexMap {
 };
 
 }  // namespace ir
+
+DEX_BUILDER_END

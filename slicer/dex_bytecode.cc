@@ -14,11 +14,15 @@
  * limitations under the License.
  */
 
+#include "dex_builder_macros.h"
+
 #include "slicer/dex_bytecode.h"
 #include "slicer/common.h"
 
 #include <assert.h>
 #include <array>
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -307,3 +311,5 @@ Instruction DecodeInstruction(const u2* bytecode) {
 }
 
 }  // namespace dex
+
+DEX_BUILDER_END

@@ -16,6 +16,8 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include <stdint.h>
 #include <string>
 
@@ -23,6 +25,8 @@
 //
 // The names for the structures and fields follows the specification:
 // https://source.android.com/devices/tech/dalvik/dex-format.html
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -334,3 +338,5 @@ std::string DescriptorToDecl(const char* descriptor);
 char DescriptorToShorty(const char* descriptor);
 
 }  // namespace dex
+
+DEX_BUILDER_END

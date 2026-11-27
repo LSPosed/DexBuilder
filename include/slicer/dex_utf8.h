@@ -16,10 +16,14 @@
 
 #pragma once
 
+#include "dex_builder_macros.h"
+
 #include "dex_format.h"
 
 // MUTF-8 (Modified UTF-8) Encoding helpers:
 // https://source.android.com/devices/tech/dalvik/dex-format.html
+
+DEX_BUILDER_BEGIN
 
 namespace dex {
 
@@ -31,3 +35,5 @@ namespace dex {
 int Utf8Cmp(const char* s1, const char* s2);
 
 }  // namespace dex
+
+DEX_BUILDER_END
